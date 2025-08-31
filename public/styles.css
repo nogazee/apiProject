@@ -1,0 +1,31 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'arial';
+}
+
+.info-container,
+#translated {
+    text-align: left;
+    width: 50%;
+}
+
+input {
+    border: 1px solid #cccccc;
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+    border: 1px solid palevioletred;
+    border-radius: 4px;
+    background-color: palevioletred;
+    color: white;
+    padding: 8px;
+}
+
+button:hover {
+    border: 1px solid peachpuff;
+    background-color: peachpuff;
+}
